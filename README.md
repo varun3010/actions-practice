@@ -1,0 +1,1 @@
+echo "# GitHub Actions Practice" > README.md
